@@ -25,6 +25,8 @@ the middle-of-line (MOL) interconnect dramatically more crowded — and parasiti
 to dominate the behaviour of a standard cell. This work is about predicting that parasitic contribution
 early enough for it to inform design decisions.
 
+For a plain-language write-up of why this matters and how the model works, read [A faster way to model CFET parasitics than running TCAD](/blog/2026/cfet-parasitic-capacitance-model/).
+
 ### What I built
 
 - Performed Design-Technology Co-Optimization (DTCO) by simulating 3D device structures in Synopsys TCAD

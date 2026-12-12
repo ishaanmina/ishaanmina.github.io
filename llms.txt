@@ -24,6 +24,7 @@ Work authorisation: can work in Belgium without sponsorship (post-graduation sea
 - [About](https://ishaanmina.github.io/): short profile and what roles Ishaan is looking for
 - [Projects](https://ishaanmina.github.io/projects/): semiconductor, TCAD and hardware projects, each with dates
 - [imec CFET thesis](https://ishaanmina.github.io/projects/imec-cfet-mol-parasitics/): MOL parasitics and DTCO for advanced CFETs
+- [Article: modelling CFET parasitics without waiting on TCAD](https://ishaanmina.github.io/blog/2026/cfet-parasitic-capacitance-model/): plain summary of the imec thesis
 - [SPAD thesis](https://ishaanmina.github.io/projects/spad-design-simulation/): silicon SPAD design in Silvaco TCAD
 - [Skills](https://ishaanmina.github.io/skills/): tools and methods, each linked to the project that used it
 - [CV](https://ishaanmina.github.io/cv/): education, experience and awards
