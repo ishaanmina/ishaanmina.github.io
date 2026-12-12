@@ -67,7 +67,7 @@ permissions:
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # ruby 3.3.5 is not available on ubuntu-26.04 (the new ubuntu-latest)
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4

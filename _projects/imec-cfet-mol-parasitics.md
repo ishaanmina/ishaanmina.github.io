@@ -1,6 +1,7 @@
 ---
 layout: page
 title: MOL parasitics for advanced CFETs
+seo_title: CFET MOL Parasitics and DTCO at imec (TCAD thesis) | Ishaan Jain
 description: Design-Technology Co-Optimization at imec — parametric TCAD, Kron-reduced parasitic networks, and a SPICE-ready compact model.
 img: assets/img/imec-thesis.png
 meta: "imec · 2025–26 · master's thesis"
@@ -23,6 +24,8 @@ Complementary FET (CFET) devices stack nFET and pFET transistors vertically, whi
 the middle-of-line (MOL) interconnect dramatically more crowded — and parasitic capacitance there starts
 to dominate the behaviour of a standard cell. This work is about predicting that parasitic contribution
 early enough for it to inform design decisions.
+
+For a plain-language write-up of why this matters and how the model works, read [A faster way to model CFET parasitics than running TCAD](/blog/2026/cfet-parasitic-capacitance-model/).
 
 ### What I built
 

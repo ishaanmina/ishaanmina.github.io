@@ -1,6 +1,6 @@
 cv:
   name: Ishaan Jain
-  label: Nanodevices and Semiconductor Engineer
+  label: Semiconductor Process and Device Engineer
   email: jain.ishaan@zohomail.eu
   location: Leuven, Belgium
   image: ""
@@ -9,8 +9,6 @@ cv:
   social_networks:
     - network: LinkedIn
       username: ishaan-jain-7515761bb
-    - network: GitHub
-      username: ishaanmina
 
   address:
     city: Leuven
@@ -38,7 +36,7 @@ cv:
         start_date: Nov 2020
         end_date: May 2024
         highlights:
-          - "First Class, 73%"
+          - "First Class, 75%"
           - "Thesis: Design and Simulation of Single Photon Avalanche Diodes (SPADs)"
           - "Coursework: Computer Architecture, Introduction to VLSI, Physical Electronics, Signals and Systems, Digital Electronics, Design of Digital Integrated Circuits, Analog and Mixed-Signal Electronics, Solid State Physics, Quantum Mechanics, Electrodynamics, Statistical Physics"
 
@@ -83,7 +81,7 @@ cv:
         url: /projects/optical-nems-xor-gate/
         summary: "Replicated a published NEMS structure and optimised it in COMSOL and MATLAB: 1550 nm operation, 0.8 µm plate displacement at 10 V controlling optical transmission."
 
-      - name: Operational Telescopic Amplifier — MICAS, KU Leuven (Sep – Nov 2024)
+      - name: Telescopic-Cascode OTA — MICAS, KU Leuven (Sep – Nov 2024)
         url: /projects/ota-analog-chip/
         summary: "Designed, taped out and measured a 180 nm OTA in Cadence Virtuoso/ADE: 87.65 dB gain, 1.23 MHz GBW, 1 mW at 1.8 V, 10 transistors. Silicon matched simulation within 1%."
 

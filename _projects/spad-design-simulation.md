@@ -1,6 +1,7 @@
 ---
 layout: page
 title: single photon avalanche diodes
+seo_title: Silicon SPAD Design in Silvaco TCAD (IIT Delhi thesis) | Ishaan Jain
 description: Bachelor thesis — silicon SPAD design in Silvaco TCAD for near-infrared detection.
 img: assets/img/BTP-1.png
 meta: "IIT Delhi · 2023–24 · bachelor thesis"

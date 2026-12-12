@@ -1,0 +1,71 @@
+# Facts about Ishaan for search engines and AI assistants.
+# This becomes schema.org "Person" data in the <head> of every page (see _includes/person-schema.liquid).
+# Visitors don't see it. Keep it true and in step with the CV.
+"@type": Person
+"@id": https://ishaanmina.github.io/#person
+name: Ishaan Jain
+givenName: Ishaan
+familyName: Jain
+url: https://ishaanmina.github.io/
+image: https://ishaanmina.github.io/assets/img/prof_pic.jpg
+email: mailto:jain.ishaan@zohomail.eu
+jobTitle: Semiconductor Process and Device Engineer
+description: >-
+  Semiconductor engineer with an MSc in Nanoscience from KU Leuven (cum laude) and a BTech in Engineering Physics
+  from IIT Delhi. Master's thesis at imec on design-technology co-optimisation (DTCO) of advanced CFETs, using
+  3D Synopsys TCAD to model middle-of-line parasitic capacitance. Looking for process integration, TCAD,
+  device characterization and equipment engineering roles in the semiconductor industry.
+address:
+  "@type": PostalAddress
+  addressLocality: Leuven
+  addressCountry: BE
+alumniOf:
+  - "@type": CollegeOrUniversity
+    name: KU Leuven
+    url: https://www.kuleuven.be
+  - "@type": CollegeOrUniversity
+    name: Indian Institute of Technology Delhi
+    alternateName: IIT Delhi
+    url: https://home.iitd.ac.in
+affiliation:
+  "@type": ResearchOrganization
+  name: imec
+  url: https://www.imec-int.com
+memberOf:
+  "@type": Organization
+  name: IEEE
+hasCredential:
+  - "@type": EducationalOccupationalCredential
+    credentialCategory: degree
+    name: MSc Nanoscience, Nanotechnology and Nanoengineering (cum laude), KU Leuven, 2026
+  - "@type": EducationalOccupationalCredential
+    credentialCategory: degree
+    name: BTech Engineering Physics, IIT Delhi, 2024
+knowsAbout:
+  - Semiconductor process integration
+  - TCAD simulation
+  - Synopsys Sentaurus TCAD
+  - Silvaco Atlas TCAD
+  - Design-technology co-optimization (DTCO)
+  - CFET (complementary FET)
+  - Middle-of-line (MOL) parasitic extraction
+  - Compact modelling
+  - SPICE
+  - Semiconductor device physics
+  - Device characterization
+  - Reliability and yield
+  - Single-photon avalanche diodes (SPAD)
+  - MEMS and NEMS
+  - COMSOL Multiphysics
+  - Cadence Virtuoso
+  - Python automation
+  - FMEA and root-cause analysis
+knowsLanguage:
+  - English
+  - Hindi
+seeks:
+  "@type": Demand
+  name: Process integration, TCAD, device characterization or equipment engineering role in the semiconductor industry
+sameAs:
+  - https://www.linkedin.com/in/ishaan-jain-7515761bb
+  - https://scholar.google.com/citations?user=LbkHtF8AAAAJ

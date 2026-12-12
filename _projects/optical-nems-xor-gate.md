@@ -1,6 +1,7 @@
 ---
 layout: page
 title: optical NEMS-based XOR gate
+seo_title: Optical NEMS XOR Gate in COMSOL (imec project) | Ishaan Jain
 description: Simulating and optimising a 1550 nm electro-mechanical optical logic gate.
 img: assets/img/XOR-2.png
 meta: "imec · 2025 · course project"
