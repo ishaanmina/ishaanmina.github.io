@@ -4,7 +4,7 @@ sitemap: false
 ---
 # Ishaan Jain
 
-> Semiconductor device and process engineer based in Leuven, Belgium. MSc in Nanoscience, Nanotechnology and Nanoengineering from KU Leuven (cum laude, 2026) with a master's thesis at imec on CFET design-technology co-optimisation. BTech in Engineering Physics from IIT Delhi (2024). Looking for process integration, TCAD, device characterization and equipment engineering roles in the semiconductor industry. Available immediately and open to relocating.
+> Semiconductor process and device engineer based in Leuven, Belgium. MSc in Nanoscience, Nanotechnology and Nanoengineering from KU Leuven (cum laude, 2026) with a master's thesis at imec on CFET design-technology co-optimisation. BTech in Engineering Physics from IIT Delhi (2024). Looking for process integration, TCAD, device characterization and equipment engineering roles in the semiconductor industry. Available immediately and open to relocating.
 
 Contact: jain.ishaan@zohomail.eu
 Work authorisation: can work in Belgium without sponsorship (post-graduation search-year permit). Eligible for the EU Blue Card elsewhere in the EU.
@@ -33,4 +33,4 @@ Work authorisation: can work in Belgium without sponsorship (post-graduation sea
 ## Elsewhere
 
 - [LinkedIn](https://www.linkedin.com/in/ishaan-jain-7515761bb)
-- [GitHub](https://github.com/ishaanmina)
+- [Google Scholar](https://scholar.google.com/citations?user=LbkHtF8AAAAJ)

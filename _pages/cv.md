@@ -2,7 +2,7 @@
 layout: cv
 permalink: /cv/
 title: CV
-seo_title: CV | Ishaan Jain, Semiconductor Device and Process Engineer
+seo_title: CV | Ishaan Jain, Semiconductor Process and Device Engineer
 nav: true
 nav_order: 5
 cv_pdf: /assets/pdf/Ishaan_Jain_CV.pdf # you can also use external links here

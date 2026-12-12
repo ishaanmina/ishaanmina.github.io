@@ -2,9 +2,9 @@
 layout: about
 title: about
 permalink: /
-seo_title: Ishaan Jain | Semiconductor Process Integration and TCAD Engineer
+seo_title: Ishaan Jain | Semiconductor Process and Device Engineer, TCAD and DTCO
 seo_description: Ishaan Jain, semiconductor engineer in Leuven. MSc KU Leuven, imec thesis on CFET DTCO with 3D TCAD. Open to process integration, TCAD and characterization roles.
-subtitle: Semiconductor device and process engineer · <a href='https://www.kuleuven.be/programmes/master-nanoscience-nanotechnology-nanoengineering'>MSc Nanoscience, KU Leuven</a>, cum laude · thesis at imec.
+subtitle: Semiconductor process and device engineer · <a href='https://www.kuleuven.be/programmes/master-nanoscience-nanotechnology-nanoengineering'>MSc Nanoscience, KU Leuven</a>, cum laude · thesis at imec.
 
 profile:
   align: right
