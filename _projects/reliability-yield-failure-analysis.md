@@ -1,10 +1,11 @@
 ---
 layout: page
 title: reliability and yield
+seo_title: Semiconductor Reliability, Yield and Failure Analysis | Ishaan Jain
 description: Failure-analysis case studies on semiconductor device degradation and yield loss.
 img: assets/img/bathtub-curve.webp
 meta: "KU Leuven · 2025 · coursework"
-importance: 9
+importance: 3
 category: semiconductor and devices
 ---
 

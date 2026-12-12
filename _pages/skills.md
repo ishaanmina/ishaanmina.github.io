@@ -2,6 +2,7 @@
 layout: page
 permalink: /skills/
 title: skills
+seo_title: "Skills: TCAD, Device Physics, Characterization | Ishaan Jain"
 description: Ranked by how much they matter for semiconductor device and process work, with a depth signal on each.
 nav: true
 nav_order: 3

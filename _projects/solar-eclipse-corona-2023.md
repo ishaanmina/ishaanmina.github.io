@@ -4,7 +4,7 @@ title: solar corona imaging, Australia 2023
 description: Equipment lead for a four-telescope coronal imaging expedition inside a two-minute totality window.
 img: assets/img/Solar-eclipse.jpg
 meta: "IIT Delhi · 2022–23 · expedition"
-importance: 3
+importance: 2
 category: hardware and instrumentation
 ---
 

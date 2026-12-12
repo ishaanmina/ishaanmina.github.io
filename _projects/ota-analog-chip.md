@@ -1,16 +1,17 @@
 ---
 layout: page
-title: operational telescopic amplifier
+title: telescopic-cascode OTA
+seo_title: 180 nm OTA Tape-out and Silicon Measurement | Ishaan Jain
 description: A 180 nm OTA designed, taped out, and measured against its own simulations.
 img: assets/img/OTA-layout.png
 meta: "KU Leuven · 2024 · course, taped out"
-importance: 3
+importance: 5
 category: semiconductor and devices
 ---
 
 **MICAS, KU Leuven** · September – November 2024 · Design and Implementation of Analogue Circuits
 
-Designed an operational telescopic amplifier to hit specific gain and bandwidth targets inside fixed
+Designed a telescopic-cascode operational transconductance amplifier (OTA) to hit specific gain and bandwidth targets inside fixed
 power and area budgets — then had it fabricated and measured the physical part, which is the rare and
 genuinely useful half of an analogue design course.
 

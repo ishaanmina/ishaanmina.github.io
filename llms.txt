@@ -1,0 +1,36 @@
+---
+permalink: /llms.txt
+sitemap: false
+---
+# Ishaan Jain
+
+> Semiconductor device and process engineer based in Leuven, Belgium. MSc in Nanoscience, Nanotechnology and Nanoengineering from KU Leuven (cum laude, 2026) with a master's thesis at imec on CFET design-technology co-optimisation. BTech in Engineering Physics from IIT Delhi (2024). Looking for process integration, TCAD, device characterization and equipment engineering roles in the semiconductor industry. Available immediately and open to relocating.
+
+Contact: jain.ishaan@zohomail.eu
+Work authorisation: can work in Belgium without sponsorship (post-graduation search-year permit). Eligible for the EU Blue Card elsewhere in the EU.
+
+## Key facts
+
+- imec, Leuven (July 2025 to August 2026), DTCO student intern and then master's thesis researcher. Ran 3D device simulations in Synopsys Sentaurus TCAD for complementary FET (CFET) logic cells. Parametrised the structure across 43 geometric and design parameters and ran multi-parameter sweeps. Wrote Python tools that turn TCAD output into middle-of-line (MOL) parasitic capacitance networks, reduced them with Kron reduction to under 10% error per capacitance, and produced a PDK-ready SPICE compact model.
+- IIT Delhi bachelor thesis (2023 to 2024): designed silicon single-photon avalanche diodes (SPADs) for near-infrared sensing in Silvaco Atlas TCAD. Compared planar and epitaxial structures and reached 30% photon detection efficiency at 800 nm with a breakdown voltage of -18.1 V.
+- KU Leuven (2024): designed, taped out and measured a 180 nm telescopic-cascode operational transconductance amplifier (OTA). Measured silicon matched simulation within 1%.
+- imec course project (2025): simulated and optimised an optical NEMS XOR gate at 1550 nm in COMSOL and MATLAB.
+- TIFR Mumbai (2023): precision optomechanical design and error budget to 16 µm and 5 µrad for a telescope spectrometer pick-up arm. Co-author on the SPIE 2024 paper.
+- Formula Student, IIT Delhi (2021 to 2022): 400 V accumulator and battery-management electronics. Team placed 3rd overall at Formula Bharat 2022.
+- Tools: Synopsys TCAD (Sentaurus, sVisual), Silvaco Atlas, COMSOL Multiphysics, Cadence Virtuoso, LTSpice, Python, MATLAB, SolidWorks, Ansys. Lab: probe stations, AFM, 2- and 4-probe and Hall measurements, thin-film deposition (PVD, CVD, spin coating).
+
+## Pages
+
+- [About](https://ishaanmina.github.io/): short profile and what roles Ishaan is looking for
+- [Projects](https://ishaanmina.github.io/projects/): semiconductor, TCAD and hardware projects, each with dates
+- [imec CFET thesis](https://ishaanmina.github.io/projects/imec-cfet-mol-parasitics/): MOL parasitics and DTCO for advanced CFETs
+- [SPAD thesis](https://ishaanmina.github.io/projects/spad-design-simulation/): silicon SPAD design in Silvaco TCAD
+- [Skills](https://ishaanmina.github.io/skills/): tools and methods, each linked to the project that used it
+- [CV](https://ishaanmina.github.io/cv/): education, experience and awards
+- [CV as PDF](https://ishaanmina.github.io/assets/pdf/Ishaan_Jain_CV.pdf)
+- [Publications](https://ishaanmina.github.io/publications/)
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/ishaan-jain-7515761bb)
+- [GitHub](https://github.com/ishaanmina)

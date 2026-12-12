@@ -1,6 +1,7 @@
 ---
 layout: page
 title: MOL parasitics for advanced CFETs
+seo_title: CFET MOL Parasitics and DTCO at imec (TCAD thesis) | Ishaan Jain
 description: Design-Technology Co-Optimization at imec — parametric TCAD, Kron-reduced parasitic networks, and a SPICE-ready compact model.
 img: assets/img/imec-thesis.png
 meta: "imec · 2025–26 · master's thesis"

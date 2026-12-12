@@ -2,7 +2,7 @@
 layout: page
 title: Gyandadhabha
 description: A free, central place for notes and past papers — open to any student who wants them.
-meta: "personal · undergraduate"
+meta: "personal · IIT Delhi · 2020–24"
 importance: 8
 category: hardware and instrumentation
 ---

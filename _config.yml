@@ -9,12 +9,12 @@ last_name: Jain
 contact_note: >
   The best way to reach me out would be through email. I am always open to discussing new projects, creative ideas or opportunities to be part of your visions. Feel free to reach out to me!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ishaan Jain — nanodevices and semiconductor engineer. MSc Nanoscience, KU Leuven; thesis at imec on parasitic modelling for advanced CFETs. Projects, publications, skills and CV.
+  Ishaan Jain, semiconductor engineer in Leuven. MSc KU Leuven, imec thesis on CFET DTCO and TCAD. Open to process integration, TCAD and characterization roles.
 # footer_text: >
 #   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 #   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 #   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: Nanotechnology, Nanodevices, KU Leuven, Ishaan Jain, Ishaan, Jain # add your own keywords or leave empty
+keywords: Ishaan Jain, semiconductor engineer, process integration engineer, TCAD engineer, device characterization, equipment engineer, DTCO, CFET, imec, KU Leuven, IIT Delhi, Sentaurus TCAD, Silvaco, nanoscience
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

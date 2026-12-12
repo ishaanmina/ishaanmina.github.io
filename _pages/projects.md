@@ -1,6 +1,7 @@
 ---
 layout: page
 title: projects
+seo_title: Semiconductor, TCAD and Hardware Projects | Ishaan Jain
 permalink: /projects/
 description: Devices, circuits and instruments I have designed, simulated or built.
 nav: true

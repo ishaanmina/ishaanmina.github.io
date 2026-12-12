@@ -1,6 +1,7 @@
 ---
 layout: page
 title: XLR-20 electric racecar
+seo_title: 400 V Formula Student Accumulator and BMS | Ishaan Jain
 description: 400 V accumulator and battery-management electronics for IIT Delhi's Formula Student car.
 img: assets/img/car-render.png
 meta: "IIT Delhi · 2021–22 · Formula Student"
