@@ -58,7 +58,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/books/";
               },
-            },{id: "books-harry-potter-series",
+            },{id: "post-a-faster-way-to-model-cfet-parasitics-than-running-tcad",
+        
+          title: "A faster way to model CFET parasitics than running TCAD",
+        
+        description: "What my imec master&#39;s thesis taught me about middle-of-line parasitics in stacked CFETs, and why I built a physics-based model and my own TCAD viewer.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/cfet-parasitic-capacitance-model/";
+          
+        },
+      },{id: "books-harry-potter-series",
           title: 'Harry Potter (series)',
           description: "",
           section: "Books",handler: () => {
@@ -134,8 +145,8 @@ ninja.data = [{
           description: "Simulating and optimising a 1550 nm electro-mechanical optical logic gate.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/optical-nems-xor-gate/";
-            },},{id: "projects-operational-telescopic-amplifier",
-          title: 'operational telescopic amplifier',
+            },},{id: "projects-telescopic-cascode-ota",
+          title: 'telescopic-cascode OTA',
           description: "A 180 nm OTA designed, taped out, and measured against its own simulations.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ota-analog-chip/";
@@ -224,18 +235,11 @@ ninja.data = [{
           window.open("mailto:%6A%61%69%6E.%69%73%68%61%61%6E@%7A%6F%68%6F%6D%61%69%6C.%65%75", "_blank");
         },
       },{
-        id: 'social-github',
-        title: 'GitHub',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://github.com/ishaanmina", "_blank");
-        },
-      },{
         id: 'social-scholar',
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=qLbkHtF8AAAAJ", "_blank");
+          window.open("https://scholar.google.com/citations?user=LbkHtF8AAAAJ", "_blank");
         },
       },{
         id: 'social-linkedin',
