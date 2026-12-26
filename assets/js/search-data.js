@@ -135,6 +135,11 @@ ninja.data = [{
           description: "A free, central place for notes and past papers — open to any student who wants them.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/gyandadhabha/";
+            },},{id: "projects-process-and-characterization-labs",
+          title: 'process and characterization labs',
+          description: "Hands-on deposition, furnace, CVD and etch steps, followed by film metrology and electrical test.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/iitd-process-characterization-labs/";
             },},{id: "projects-mol-parasitics-for-advanced-cfets",
           title: 'MOL parasitics for advanced CFETs',
           description: "Design-Technology Co-Optimization at imec — parametric TCAD, Kron-reduced parasitic networks, and a SPICE-ready compact model.",
