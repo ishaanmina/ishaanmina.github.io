@@ -85,6 +85,15 @@ Using more than one method on the same film was useful in itself. When two thick
 difference usually points to an assumption in one of the models, like the optical constants used to fit the
 ellipsometry data.
 
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/iitd-afm.png" title="Atomic force microscope at IIT Delhi" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    An atomic force microscope at IIT Delhi, the same type as the one I used for surface roughness. Photo: IIT Delhi
+</div>
+
 ### Electrical test
 
 On a probe station I measured **I-V and C-V**, leakage and breakdown on **diodes, MOS capacitors and MIM
@@ -104,6 +113,11 @@ outside the lab manual's error margin. The professors re-ran it, found the sampl
 manual was revised. To log the old 1000 K temperature meter during the phase-transition runs, I wrote a
 small Python and OpenCV program that read the meter display from a camera feed in real time.
 
+Some of the older lab instruments had electronics you could get at, and their readings came out only on
+segment displays that we copied down by hand. On those I opened the covers, put probes on the display board
+and read the values straight into an Arduino or ESP, so the data was logged automatically instead of written
+down.
+
 ### Where this connects
 
 These labs are the hands-on side of the process simulation I did later. The
@@ -115,4 +129,4 @@ real film stack and its tolerances look like.
 
 Sputtering · thermal evaporation · oxidation and anneal furnaces · thermal CVD · RIE · wet etch · resist
 spin-coat · vacuum systems and leak checks · ellipsometry · profilometry · AFM · 4-point probe · I-V and C-V
-characterization
+characterization · instrument data logging with Arduino or ESP
