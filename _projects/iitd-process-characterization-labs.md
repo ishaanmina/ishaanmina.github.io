@@ -45,7 +45,7 @@ find that before the film than after it.
     </div>
 </div>
 <div class="caption">
-    High-vacuum evaporation chambers at IIT Delhi, the kind of system used for the deposition steps. Each is pumped by a rotary or scroll pump and a turbomolecular pump. Photo: IIT Delhi, GLAD and Nano-CVD Lab (<a href="https://web.iitd.ac.in/~jpsingh/facilities.php">web.iitd.ac.in/~jpsingh</a>)
+    High-vacuum evaporation chambers at IIT Delhi, the same type as the ones I used for the deposition steps. Each is pumped by a rotary or scroll pump and a turbomolecular pump. Photo: IIT Delhi, GLAD and Nano-CVD Lab (<a href="https://web.iitd.ac.in/~jpsingh/facilities.php">web.iitd.ac.in/~jpsingh</a>)
 </div>
 
 ### Thermal processing and the boron CVD split
@@ -64,7 +64,7 @@ at a time, otherwise you cannot say which knob did what.
     </div>
 </div>
 <div class="caption">
-    A tube furnace used for CVD and thermal steps at IIT Delhi. Photo: IIT Delhi, GLAD and Nano-CVD Lab (<a href="https://web.iitd.ac.in/~jpsingh/facilities.php">web.iitd.ac.in/~jpsingh</a>)
+    A tube furnace for CVD and thermal steps at IIT Delhi, the same type as the one I used. Photo: IIT Delhi, GLAD and Nano-CVD Lab (<a href="https://web.iitd.ac.in/~jpsingh/facilities.php">web.iitd.ac.in/~jpsingh</a>)
 </div>
 
 ### Patterning and etch
