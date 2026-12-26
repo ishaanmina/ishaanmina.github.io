@@ -1,0 +1,99 @@
+---
+layout: page
+title: process and characterization labs
+seo_title: Hands-on Semiconductor Process and Characterization Labs (IIT Delhi) | Ishaan Jain
+seo_description: Course labs at IIT Delhi where I ran sputtering, evaporation, oxidation, boron CVD and RIE, then measured the films and probed I-V and C-V on diodes and MOS capacitors.
+description: Hands-on deposition, furnace, CVD and etch steps, followed by film metrology and electrical test.
+img: assets/img/iitd-process-lab-flow.png
+meta: "IIT Delhi · 2023 · course labs"
+importance: 2
+category: semiconductor and devices
+---
+
+**IIT Delhi** · January – May 2023 · Semiconductor process and characterization course labs
+
+Most of my device work is simulation. This page is about the semester where I ran the tools myself: course
+labs in which our group took films and test structures through deposition, thermal steps and etch, and then
+measured what we had made. These were teaching labs in a small group, not a production line, and I operated the tool
+for each step below.
+
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/iitd-process-lab-flow.png" title="The steps I ran in the IIT Delhi labs, grouped into five stages. The dashed line is the loop that made the labs useful: a measurement decides the next split." class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    The steps I ran in the IIT Delhi labs, grouped into five stages. The dashed line is the loop that made the labs useful: a measurement decides the next split.
+</div>
+
+<!-- Photo slot: add your own lab photo or plot here (only one you took or are allowed to use). -->
+
+### Vacuum and deposition
+
+Every deposition started with the chamber. I pumped it down, watched the Pirani gauge through the rough
+vacuum range and the Penning gauge below it, ran bake-outs, and leak-checked before trusting a base pressure.
+Then I deposited copper and boron films by **sputtering** and **thermal evaporation**.
+
+The vacuum part sounds like housekeeping, but it is where most failed runs start. A chamber that will not
+reach base pressure is telling you something about a seal or a contaminated surface, and it is far cheaper to
+find that before the film than after it.
+
+### Thermal processing and the boron CVD split
+
+I ran **oxidation** and **annealing** furnace steps, and a **boron thermal CVD** experiment in which we split
+the deposition over **350–850 °C** and **10 s to 10 min**.
+
+The result was the one physics predicts, which is the point of running it: longer runs gave thicker boron
+films with lower sheet resistance. Seeing it on a 4-point probe after setting the recipe yourself is a
+different thing from reading it in a textbook. It also taught me to plan a split so that one variable moves
+at a time, otherwise you cannot say which knob did what.
+
+### Patterning and etch
+
+I spin-coated and developed resist, etched by **reactive ion etching** (plasma dry etch), and did wet etching
+with acids and etchants in a fume hood, following the safety data sheets.
+
+### Film metrology
+
+Each film was measured, not assumed:
+
+- **Ellipsometry** for thin transparent film thickness, such as grown oxide
+- **Stylus profilometry** for step heights after deposition or etch
+- **AFM** for surface roughness at the nanometre scale
+- **4-point probe** for sheet resistance, without the contact resistance a two-probe reading includes
+
+Using more than one method on the same film was useful in itself. When two thicknesses disagree, the
+difference usually points to an assumption in one of the models, like the optical constants used to fit the
+ellipsometry data.
+
+### Electrical test
+
+On a probe station I measured **I-V and C-V**, leakage and breakdown on **diodes, MOS capacitors and MIM
+capacitors**, and extracted **oxide thickness and doping** from the data.
+
+The extraction is standard and worth stating. In strong accumulation a MOS capacitor's capacitance is set by
+the oxide alone, so the oxide thickness follows from the area and the permittivity. In depletion, the slope
+of 1/C² against voltage gives the doping of the substrate. Leakage and breakdown then tell you whether the
+oxide you grew in step 2 is any good.
+
+<!-- Photo slot: a C-V or I-V plot from your own lab notebook would fit here. Only use real data. -->
+
+### Also in that semester
+
+In the same lab term I measured the critical temperature of a **YBCO** superconductor sample and got a value
+outside the lab manual's error margin. The professors re-ran it, found the sample was the problem, and the
+manual was revised. To log the old 1000 K temperature meter during the phase-transition runs, I wrote a
+small Python and OpenCV program that read the meter display from a camera feed in real time.
+
+### Where this connects
+
+These labs are the hands-on side of the process simulation I did later. The
+[SPAD thesis](/projects/spad-design-simulation/) runs the same kind of implant, lithography and thermal steps
+in Silvaco Athena, and the [CFET work at IMEC](/projects/imec-cfet-mol-parasitics/) depends on knowing what a
+real film stack and its tolerances look like.
+
+### Skills
+
+Sputtering · thermal evaporation · oxidation and anneal furnaces · thermal CVD · RIE · wet etch · resist
+spin-coat · vacuum systems and leak checks · ellipsometry · profilometry · AFM · 4-point probe · I-V and C-V
+characterization
