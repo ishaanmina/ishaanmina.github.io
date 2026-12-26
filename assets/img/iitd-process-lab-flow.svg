@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <text x="600" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">Process and characterization labs, IIT Delhi (2023): the steps I ran</text>
+  <text x="600" y="70" text-anchor="middle" font-size="15" fill="#666">From an empty vacuum chamber to an extracted oxide thickness</text>
+
+  <!-- stage boxes -->
+  <g font-size="15" fill="#222">
+    <rect x="20" y="100" width="212" height="300" rx="12" fill="#e8f0fb" stroke="#3b6fb6" stroke-width="2"/>
+    <text x="126" y="132" text-anchor="middle" font-weight="bold" font-size="17" fill="#3b6fb6">1. Vacuum</text>
+    <text x="126" y="152" text-anchor="middle" font-weight="bold" font-size="17" fill="#3b6fb6">and deposition</text>
+    <text x="36" y="190">• Pump-down</text>
+    <text x="36" y="214">• Pirani / Penning gauges</text>
+    <text x="36" y="238">• Leak check, bake-out</text>
+    <text x="36" y="272">• Sputtering</text>
+    <text x="36" y="296">• Thermal evaporation</text>
+    <text x="36" y="330" fill="#555">Copper and boron films</text>
+
+    <rect x="257" y="100" width="212" height="300" rx="12" fill="#fdf0e3" stroke="#c46a12" stroke-width="2"/>
+    <text x="363" y="132" text-anchor="middle" font-weight="bold" font-size="17" fill="#c46a12">2. Thermal</text>
+    <text x="363" y="152" text-anchor="middle" font-weight="bold" font-size="17" fill="#c46a12">processing</text>
+    <text x="273" y="190">• Oxidation furnace</text>
+    <text x="273" y="214">• Annealing furnace</text>
+    <text x="273" y="248">• Boron thermal CVD</text>
+    <text x="290" y="272" fill="#555">split: 350–850 °C</text>
+    <text x="290" y="296" fill="#555">and 10 s – 10 min</text>
+
+    <rect x="494" y="100" width="212" height="300" rx="12" fill="#eaf6ec" stroke="#2e8b47" stroke-width="2"/>
+    <text x="600" y="132" text-anchor="middle" font-weight="bold" font-size="17" fill="#2e8b47">3. Pattern</text>
+    <text x="600" y="152" text-anchor="middle" font-weight="bold" font-size="17" fill="#2e8b47">and etch</text>
+    <text x="510" y="190">• Resist spin-coat</text>
+    <text x="510" y="214">• Expose and develop</text>
+    <text x="510" y="248">• RIE (plasma dry etch)</text>
+    <text x="510" y="272">• Wet etch in a</text>
+    <text x="525" y="296">fume hood, per SDS</text>
+
+    <rect x="731" y="100" width="212" height="300" rx="12" fill="#f3ecfa" stroke="#7a4bb0" stroke-width="2"/>
+    <text x="837" y="132" text-anchor="middle" font-weight="bold" font-size="17" fill="#7a4bb0">4. Film</text>
+    <text x="837" y="152" text-anchor="middle" font-weight="bold" font-size="17" fill="#7a4bb0">metrology</text>
+    <text x="747" y="190">• Ellipsometry</text>
+    <text x="747" y="214">• Stylus profilometry</text>
+    <text x="747" y="238">• AFM</text>
+    <text x="747" y="262">• 4-point probe</text>
+    <text x="747" y="296" fill="#555">Thickness, roughness,</text>
+    <text x="747" y="318" fill="#555">sheet resistance</text>
+
+    <rect x="968" y="100" width="212" height="300" rx="12" fill="#fbe9ec" stroke="#b5384d" stroke-width="2"/>
+    <text x="1074" y="132" text-anchor="middle" font-weight="bold" font-size="17" fill="#b5384d">5. Electrical</text>
+    <text x="1074" y="152" text-anchor="middle" font-weight="bold" font-size="17" fill="#b5384d">test</text>
+    <text x="984" y="190">• I-V and C-V probing</text>
+    <text x="984" y="214">• Leakage, breakdown</text>
+    <text x="984" y="248" fill="#555">On diodes, MOSCAPs</text>
+    <text x="984" y="272" fill="#555">and MIM capacitors</text>
+    <text x="984" y="306">→ oxide thickness</text>
+    <text x="984" y="330">→ doping</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#555" stroke-width="2.5" marker-end="url(#arr)">
+    <line x1="233" y1="250" x2="255" y2="250"/>
+    <line x1="470" y1="250" x2="492" y2="250"/>
+    <line x1="707" y1="250" x2="729" y2="250"/>
+    <line x1="944" y1="250" x2="966" y2="250"/>
+  </g>
+
+  <!-- feedback loop -->
+  <path d="M1074,402 L1074,452 L363,452 L363,404" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <text x="718" y="478" text-anchor="middle" font-size="15" fill="#666">Measured result feeds the next split: e.g. longer boron CVD runs gave thicker films with lower sheet resistance</text>
+  <text x="1180" y="510" text-anchor="end" font-size="12" fill="#999">Schematic, not measured data</text>
+</svg>
