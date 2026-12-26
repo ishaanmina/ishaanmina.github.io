@@ -26,8 +26,6 @@ for each step below.
     The steps I ran in the IIT Delhi labs, grouped into five stages. The dashed line is the loop that made the labs useful: a measurement decides the next split.
 </div>
 
-<!-- Photo slot: add your own lab photo or plot here (only one you took or are allowed to use). -->
-
 ### Vacuum and deposition
 
 Every deposition started with the chamber. I pumped it down, watched the Pirani gauge through the rough
@@ -38,6 +36,18 @@ The vacuum part sounds like housekeeping, but it is where most failed runs start
 reach base pressure is telling you something about a seal or a contaminated surface, and it is far cheaper to
 find that before the film than after it.
 
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/iitd-thermal-evaporator.jpg" title="Thermal evaporation chamber at IIT Delhi" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/iitd-ebeam-evaporator.jpg" title="E-beam and thermal evaporation chamber at IIT Delhi" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    High-vacuum evaporation chambers at IIT Delhi, the kind of system used for the deposition steps. Each is pumped by a rotary or scroll pump and a turbomolecular pump. Photo: IIT Delhi, GLAD and Nano-CVD Lab (<a href="https://web.iitd.ac.in/~jpsingh/facilities.php">web.iitd.ac.in/~jpsingh</a>)
+</div>
+
 ### Thermal processing and the boron CVD split
 
 I ran **oxidation** and **annealing** furnace steps, and a **boron thermal CVD** experiment in which we split
@@ -47,6 +57,15 @@ The result was the one physics predicts, which is the point of running it: longe
 films with lower sheet resistance. Seeing it on a 4-point probe after setting the recipe yourself is a
 different thing from reading it in a textbook. It also taught me to plan a split so that one variable moves
 at a time, otherwise you cannot say which knob did what.
+
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-5 mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/iitd-cvd-tube-furnace.jpg" title="Tube furnace for CVD at IIT Delhi" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    A tube furnace used for CVD and thermal steps at IIT Delhi. Photo: IIT Delhi, GLAD and Nano-CVD Lab (<a href="https://web.iitd.ac.in/~jpsingh/facilities.php">web.iitd.ac.in/~jpsingh</a>)
+</div>
 
 ### Patterning and etch
 
